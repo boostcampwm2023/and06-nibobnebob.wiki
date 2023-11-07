@@ -1,4 +1,4 @@
-### Commit Message
+## 🖋️ Commit Message
 - **feat** : 새로운 기능과 관련된 것
 - **fix** : 버그(에러) 수정
 - **docs** : Readme 수정
@@ -13,7 +13,7 @@
 
 <br><br>
 
-> **Github branch 규칙**
+## 📁 Github branch 규칙
 - `main` : default branch
 - `develop` : dev branch
     - Android : `develop/aos`
@@ -36,7 +36,7 @@
 
 <br><br>
 
-> **협업 규칙**
+## 🤝 협업 규칙
 - ***upstream 에서 브랜치(feature-branch) 생성 후 포크***
 - upstream 에서 새 기능 브랜치(feature-branch)를 생성합.
 - 해당 브랜치를 포크(fork)하여 origin에 복사. - *main only 옵션 해제*
@@ -49,7 +49,7 @@
 
 <br><br>
 
-> **Github 작업 방법** 
+## 💻 Github 작업 방법
 - **Issue tracking 방법**
 
   - 작업 내용을 TODO List로 담은 `issue`를 생성
