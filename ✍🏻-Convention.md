@@ -1,4 +1,4 @@
-> **Commit Message**
+### Commit Message
 - **feat** : 새로운 기능과 관련된 것
 - **fix** : 버그(에러) 수정
 - **docs** : Readme 수정
