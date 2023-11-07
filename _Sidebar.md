@@ -1,14 +1,18 @@
-### 📍 Ground Rule
+## 📍 Ground Rule
 * [팀 규칙](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%93%8D-Team-Ground-Rule)
 
-### [📔 Convention](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention)
+## [📔 Convention](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention)
 * [Commit Message](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention#%EF%B8%8F-commit-message)
 * [branch 규칙](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention#-github-branch-%EA%B7%9C%EC%B9%99)
 * [협업 규칙](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention#-%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99)
 * [Github 작업 방법](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention#-github-%EC%9E%91%EC%97%85-%EB%B0%A9%EB%B2%95)
 
+## 🏗️ 기획 및 설계
+* [기획상세](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%84%A4%EA%B3%84#%EA%B8%B0%ED%9A%8D-%EC%83%81%EC%84%B8)
+* [FlowChart](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%84%A4%EA%B3%84#flowchart)
+* [WireFrame](https://www.figma.com/file/5R3cLTWCB1L2ukpthS6rgJ?embed_host=notion&kind=&mode=design&node-id=0-1&t=FrunV2RXXGml5ylf-0&type=design&viewer=1)
 
-### 📝 회의록
+## 📝 회의록
 * <details>
   <summary>week 1</summary>
   <div markdown="1">
