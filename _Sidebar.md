@@ -11,6 +11,8 @@
 * [기획상세](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%84%A4%EA%B3%84#%EA%B8%B0%ED%9A%8D-%EC%83%81%EC%84%B8)
 * [FlowChart](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F-%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%84%A4%EA%B3%84#flowchart)
 * [WireFrame](https://www.figma.com/file/5R3cLTWCB1L2ukpthS6rgJ?embed_host=notion&kind=&mode=design&node-id=0-1&t=FrunV2RXXGml5ylf-0&type=design&viewer=1)
+* [Feature List](https://docs.google.com/spreadsheets/d/1z26deo1rmjP9H2LibTZikfhk6sTTP5gZ1F50FWlACFU/edit#gid=0)
+* [BackLog](https://docs.google.com/spreadsheets/d/1z26deo1rmjP9H2LibTZikfhk6sTTP5gZ1F50FWlACFU/edit#gid=646877455)
 
 ## 📝 회의록
 * <details>
