@@ -14,8 +14,9 @@
 * [Feature List](https://docs.google.com/spreadsheets/d/1z26deo1rmjP9H2LibTZikfhk6sTTP5gZ1F50FWlACFU/edit#gid=0)
 * [BackLog](https://docs.google.com/spreadsheets/d/1z26deo1rmjP9H2LibTZikfhk6sTTP5gZ1F50FWlACFU/edit#gid=646877455)
 
-## [✒ 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-* [Commit Message](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%8D%F0%9F%8F%BB-Convention#%EF%B8%8F-commit-message)
+## ✒ 개발일지
+* [[AOS] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BAOS%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
+* [[BE] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BBE%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 
 ## 📝 회의록
