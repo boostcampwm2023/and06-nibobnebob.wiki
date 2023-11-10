@@ -20,7 +20,8 @@
 
 
 ## ⏰ 회고
-* 👬 [팀 회고](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+* 👬 팀 회고
+  * [week 1](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 * 🙍‍♂️ 개인 회고
   * [K011 노균욱](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK011%5D-%EB%85%B8%EA%B7%A0%EC%9A%B1)
   * [K015 박진성](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK015%5D-%EB%B0%95%EC%A7%84%EC%84%B1)
