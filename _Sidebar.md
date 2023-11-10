@@ -20,7 +20,7 @@
 
 
 ## ⏰ 개인회고
-
+* [K015 박진성](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK015%5D-%EB%B0%95%EC%A7%84%EC%84%B1)
 
 
 ## 📝 회의록
