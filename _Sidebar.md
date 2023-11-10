@@ -19,12 +19,14 @@
 * [[BE] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BBE%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 
-## ⏰ 개인회고
-* [K011 노균욱](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK011%5D-%EB%85%B8%EA%B7%A0%EC%9A%B1)
-* [K015 박진성](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK015%5D-%EB%B0%95%EC%A7%84%EC%84%B1)
-* [K024 오세영](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK024%5D-%EC%98%A4%EC%84%B8%EC%98%81)
-* [J123 이태훈](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ123%5D-%EC%9D%B4%ED%83%9C%ED%9B%88)
-* [J155 최근혁](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ155%5D-%EC%B5%9C%EA%B7%BC%ED%98%81)
+## ⏰ 회고
+* 👬 [팀 회고](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+* 🙍‍♂️ 개인 회고
+  * [K011 노균욱](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK011%5D-%EB%85%B8%EA%B7%A0%EC%9A%B1)
+  * [K015 박진성](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK015%5D-%EB%B0%95%EC%A7%84%EC%84%B1)
+  * [K024 오세영](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK024%5D-%EC%98%A4%EC%84%B8%EC%98%81)
+  * [J123 이태훈](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ123%5D-%EC%9D%B4%ED%83%9C%ED%9B%88)
+  * [J155 최근혁](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ155%5D-%EC%B5%9C%EA%B7%BC%ED%98%81)
 
 
 ## 📝 회의록
