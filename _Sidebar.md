@@ -19,6 +19,10 @@
 * [[BE] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BBE%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 
 
+## ⏰ 개인회고
+
+
+
 ## 📝 회의록
 * <details>
   <summary>week 1</summary>
