@@ -26,6 +26,7 @@
   * [K011 노균욱](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK011%5D-%EB%85%B8%EA%B7%A0%EC%9A%B1)
   * [K015 박진성](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK015%5D-%EB%B0%95%EC%A7%84%EC%84%B1)
   * [K024 오세영](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK024%5D-%EC%98%A4%EC%84%B8%EC%98%81)
+    * [네이버 지도 API 읽어보기](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%97%BA%EF%B8%8F-%EB%84%A4%EC%9D%B4%EB%B2%84%EC%A7%80%EB%8F%84-API-%EB%AC%B8%EC%84%9C-%EC%9D%BD%EC%96%B4%EB%B3%B4%EA%B8%B0)
   * [J123 이태훈](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ123%5D-%EC%9D%B4%ED%83%9C%ED%9B%88)
   * [J155 최근혁](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ155%5D-%EC%B5%9C%EA%B7%BC%ED%98%81)
 
