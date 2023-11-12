@@ -16,7 +16,6 @@
 
 ## ✒ 개발일지
 * [[AOS] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BAOS%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-* [[BE] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BBE%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 * <details>
   <summary >[BE] 개발일지</summary>
   <div markdown="1">
