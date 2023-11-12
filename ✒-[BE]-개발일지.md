@@ -14,9 +14,9 @@
 <br>
 
 ## 📢2023-11-09
-> ### 고민사항
+> **고민사항**
 
- #### DB 관련 작업을 featureList에 추가해야하는가? 추가한다면 비기능적인 부분인가? 추가하여 DB를 FeatureList의 title로 정한다면, 각각의 다른 기능들에서는 DB entity, schema같은 부분들의 설계를 고려해야 하는가?
+ **DB 관련 작업을 featureList에 추가해야하는가? 추가한다면 비기능적인 부분인가? 추가하여 DB를 FeatureList의 title로 정한다면, 각각의 다른 기능들에서는 DB entity, schema같은 부분들의 설계를 고려해야 하는가?**
 
 - DB 관련 작업을 featureList에 추가한다면, 각 기능 별 task에서는 DB를 통해 작업하는 부분을 제외시켜야 할지 고민이 되었다.
 
@@ -24,7 +24,7 @@
 
 <br>
 
-#### 단일 엔드포인트 처리, 분리된 엔드포인트
+**단일 엔드포인트 처리, 분리된 엔드포인트**
 
 -  /api/user/follow-list의 단일 엔드포인트 에서 팔로우 / 언팔로우 처리
 -  [post] /api/user/follow 와 [post] /api/user/unfollow와 같이 같은 메서드이지만 url을 다르게 작성하여 분리된 엔드포인트에서의 처리
@@ -35,7 +35,7 @@
     - 이유 : 단일 엔드포인트 처리로 두 기능을 처리 가능하기에 단순하지만, 같은 메서드이면서 같은 url이라면 어떤 동작을 수행하는지 명확하게 알기 어렵다. RESTful API에 맞게 같은 url을 사용하더라도 HTTP메서드를 다르게 하여 엔드포인트의 동작을 다르게 하여 엔드포인트를 구분하는 기준으로 정하는 것이 좋다고 판단하였음.
 <br>
 
-#### 사용자에대한 get, post, put, delete 요청에 대한 엔드포인트 형태
+**사용자에대한 get, post, put, delete 요청에 대한 엔드포인트 형태**
 
 -  put /api/user/{userId}
 -  put /api/user
@@ -46,13 +46,13 @@
 
 <br>
 
-> ### 비기능적 FeatureList 추가 ( DB, 배포, API 문서화, 보안, 로깅 )
+> **비기능적 FeatureList 추가 ( DB, 배포, API 문서화, 보안, 로깅 )**
 
 ![image](https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/33c84d3d-2c22-403f-8552-f827871450db)
 
 <br>
 
-> ### 배포
+> **배포**
 
 - https://guide.ncloud-docs.com/docs/devtools-devtools-4-3
 
@@ -60,15 +60,15 @@
 
 <br>
 
-> ### Api 문서 작성 시작
+> **Api 문서 작성 시작**
 
 - [https://www.notion.so/API-LIST-bda2face2c8741bdaf5a39fdee6a31c7?pvs=4](https://www.notion.so/API-LIST-bda2face2c8741bdaf5a39fdee6a31c7?pvs=21)
 
 <br>
 
-> ### 개발 프로세스
+> **개발 프로세스**
 
-#### 기술 스택
+**기술 스택**
 
 - 프레임워크 : NestJS
     - IOC
@@ -87,7 +87,7 @@
 
 <br>
 
-> ### 네이버 api - Geocode
+> **네이버 api - Geocode**
 
 - https://api.ncloud-docs.com/docs/ai-naver-mapsgeocoding-geocode
 
