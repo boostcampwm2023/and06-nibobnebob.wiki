@@ -19,6 +19,8 @@
 
     - 결과 : featureList에 있는 DB 부분을 통해 DB 쪽 스토리를 만들고 이 부분에서 공통적으로 진행할 erd, schema 설계등의 작업을 하고, 다른 기능에 대한 스토리에서 각각에 필요한 DB 조회나 업데이트 등의 기능을 task로 적기로 결정
 
+<br>
+
 #### 단일 엔드포인트 처리, 분리된 엔드포인트
 
 -  /api/user/follow-list의 단일 엔드포인트 에서 팔로우 / 언팔로우 처리
@@ -28,6 +30,7 @@
     - 결과 : 3번 채택
 
     - 이유 : 단일 엔드포인트 처리로 두 기능을 처리 가능하기에 단순하지만, 같은 메서드이면서 같은 url이라면 어떤 동작을 수행하는지 명확하게 알기 어렵다. RESTful API에 맞게 같은 url을 사용하더라도 HTTP메서드를 다르게 하여 엔드포인트의 동작을 다르게 하여 엔드포인트를 구분하는 기준으로 정하는 것이 좋다고 판단하였음.
+<br>
 
 #### 사용자에대한 get, post, put, delete 요청에 대한 엔드포인트 형태
 
@@ -38,9 +41,13 @@
 
    - jwt 형식을 사용할 때 payload에 userid를 넣어준다면 엔드포인트에 넣어주지 않고 동작할 수 있다고 판단함
 
+<br>
+
 > ### 비기능적 FeatureList 추가 ( DB, 배포, API 문서화, 보안, 로깅 )
 
 ![image](https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/33c84d3d-2c22-403f-8552-f827871450db)
+
+<br>
 
 > ### 배포
 
@@ -48,9 +55,13 @@
 
 - VPC : Virtual Private Cloud [ 클라우드 컴퓨팅 환경에서 사용자가 정의한 가상 네트워크 ]
 
+<br>
+
 > ### Api 문서 작성 시작
 
 - [https://www.notion.so/API-LIST-bda2face2c8741bdaf5a39fdee6a31c7?pvs=4](https://www.notion.so/API-LIST-bda2face2c8741bdaf5a39fdee6a31c7?pvs=21)
+
+<br>
 
 > ### 개발 프로세스
 
@@ -70,6 +81,8 @@
 - DB : MongoDB, **PostgreSQL**, MySQL
     - 설계 툴 : https://dbdiagram.io/home
 - Web Server : NginX, Apache
+
+<br>
 
 > ### 네이버 api - Geocode
 
