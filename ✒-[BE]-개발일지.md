@@ -96,3 +96,46 @@
 - 카카오 음식점 api
 
 - https://developers.kakao.com/docs/latest/ko/local/dev-guide#search-by-category
+
+
+<br>
+
+## 📢2023-11-11
+
+### 고민사항
+
+> 1. 
+#### refresh-token 처리 하는 엔드포인트를 분류해야 하는가?
+    - 미들웨어에서 바로 처리를 해줘도 되지 않을까?
+    - 만약 그렇다면, 미들웨어에서는 어떻게 처리를 하지? 미들웨어 위치를 뒤로 미뤄야 할까?
+- 결론 :
+    - refresh-token을 처리하는 엔드포인트를 분류하되, access-token 유효성 검사는 미들웨어에서 하자.
+- 이유 :
+    - 같은 엔드포인트에서 access-token를 처리하는 로직과 refresh-token을 처리하는 로직이 있다면, 요청이 access-token이 올 때가 있고 refresh-token이 올때가 나눠지므로 일관성 있게 같은 형식의 요청만 받아오고 이를 처리하도록 하는 것이 좋을 것 같았다.
+
+<br>
+<br>
+
+> 2.
+
+#### Oauth를 앱(프론트)에서 처리하여 이후 서버에 로그인 요청을 보낸다면, 서버는 클라이언트에게 어떤 정보를 받아서 처리를 해야하는가?
+- 결론:
+    - Resource Server의 Authorization Code를 클라이언트가 서버에게 전송한다.
+    - 서버는 클라이언트로부터 받은 Authorization Code를 사용하여 소셜 로그인 제공자에게 Access Token을 요청한다.
+    - 서버는 받은 Access Token을 사용하여 사용자의 프로필 정보(이름, 이메일 등)를 소셜 로그인 제공자로부터 가져온다.
+    - 이후 서버는 DB서버 테이블 정보와 해당 정보가 일치하는지 확인.
+
+
+#### 한 일 / 할 일 
+
+1. API 문서화 작업
+    - /api/auth 요청 문서화 하기
+    - access-token 확인은 미들웨어에서 하도록 계획.
+    - refresh-token 발급하는 end-point 분리.
+    - 각 요청에 대한 성공 / 실패 상황에 대한 응답 작성.
+2. 11월 12일 일요일에 할 일 미리 정하기 ( 중요도 순서 )
+    - API 문서화 로그인은 필수 ( 에러를 포함한 응답, 나머지는 정상 응답 위주 ) 
+    - DB 스키마 설계, ERD 그리기 (  https://dbdiagram.io/home , PostgreSQL )
+    - 개발 프로세스 룰 정하기 ( 시간이 남으면 )
+
+<br>
