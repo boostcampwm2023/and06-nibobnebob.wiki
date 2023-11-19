@@ -13,6 +13,7 @@
 * [WireFrame](https://www.figma.com/file/5R3cLTWCB1L2ukpthS6rgJ?embed_host=notion&kind=&mode=design&node-id=0-1&t=FrunV2RXXGml5ylf-0&type=design&viewer=1)
 * [Feature List](https://docs.google.com/spreadsheets/d/1z26deo1rmjP9H2LibTZikfhk6sTTP5gZ1F50FWlACFU/edit#gid=399729850)
 * [BackLog](https://docs.google.com/spreadsheets/d/1z26deo1rmjP9H2LibTZikfhk6sTTP5gZ1F50FWlACFU/edit#gid=1396326280)
+* [Design](https://www.figma.com/file/5R3cLTWCB1L2ukpthS6rgJ/NiBobNeBob?type=design&node-id=230-870&mode=design&t=N0ajdWDVN5iRyStd-0)
 
 ## ✒ 개발일지
 * [[AOS] 개발일지](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%9C%92-%5BAOS%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
@@ -39,6 +40,7 @@
   * [K015 박진성](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK015%5D-%EB%B0%95%EC%A7%84%EC%84%B1)
   * [K024 오세영](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK024%5D-%EC%98%A4%EC%84%B8%EC%98%81)
     * [네이버 지도 API 읽어보기](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%97%BA%EF%B8%8F-%EB%84%A4%EC%9D%B4%EB%B2%84%EC%A7%80%EB%8F%84-API-%EB%AC%B8%EC%84%9C-%EC%9D%BD%EC%96%B4%EB%B3%B4%EA%B8%B0)
+    * [Flow 이모저모](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E3%80%B0%EF%B8%8F-Flow---%EC%9D%B4%EB%AA%A8%EC%A0%80%EB%AA%A8)
   * [J123 이태훈](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ123%5D-%EC%9D%B4%ED%83%9C%ED%9B%88)
   * [J155 최근혁](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BJ155%5D-%EC%B5%9C%EA%B7%BC%ED%98%81)
 
