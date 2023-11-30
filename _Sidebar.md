@@ -98,6 +98,7 @@
     * [Day16](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%98%80%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#%EF%B8%8F-day16)
     * [Day17](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%98%80%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#%EF%B8%8F-day17)
     * [Day18](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%98%80%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#%EF%B8%8F-day18)
+    * [Day19](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E2%98%80%EF%B8%8F-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC#%EF%B8%8F-day19)
 
   </div>
   </details>
