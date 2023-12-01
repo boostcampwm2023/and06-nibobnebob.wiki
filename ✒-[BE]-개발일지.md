@@ -316,7 +316,8 @@
 
 ![image](https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/d36c66f3-c2f2-46ad-b954-681fedf0cfeb)
 
-## 📢2023-11-22
+## 📢2023-11-21
+
 >**고민사항**
 
 **앱 사용자에게 제공할 지도 음식점 정보 데이터 제공 - 음식점 정보를 받아오는 api**
