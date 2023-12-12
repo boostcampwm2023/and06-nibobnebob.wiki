@@ -2,7 +2,7 @@
 
 | 사용 기술 | 기술 선택의 이유 |
 | --------- | --------------- |
-| <img src="https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/cc492162-a81b-4319-9618-637ff27fa38a" width="200" height="100"> |  프로젝트는 TypeScript를 기반으로 한 서버 아키텍처를 사용하며, NestJS를 선택했습니다. NestJS는 Angular에서 영감을 받은 모듈러 아키텍처를 채택하고 있어, 모듈, 컨트롤러, 서비스 등을 쉽게 구성할 수 있습니다. 이는 개발의 유연성과 확장성을 높여주며, 기능 추가나 변경이 간편해집니다. |
+| <img src="https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/cc492162-a81b-4319-9618-637ff27fa38a" width="300" height="100"> |  프로젝트는 TypeScript를 기반으로 한 서버 아키텍처를 사용하며, NestJS를 선택했습니다. NestJS는 Angular에서 영감을 받은 모듈러 아키텍처를 채택하고 있어, 모듈, 컨트롤러, 서비스 등을 쉽게 구성할 수 있습니다. 이는 개발의 유연성과 확장성을 높여주며, 기능 추가나 변경이 간편해집니다. |
 | <img src="https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/2805dbb5-773f-4c5b-bf68-75f2bdc758f6" width="200" height="100"> | 백엔드 개발 인원 모두가 ORM(Object-Relational Mapping) 사용 경험이 적었습니다. 이를 고려하여, 문서가 풍부하고 TypeScript 클래스 및 데코레이터를 사용하는 TypeORM을 선택했습니다. 이는 TypeScript를 처음 사용하는 저희에게 좋은 학습 기회를 제공하며, 프로젝트에 보다 많은 TypeORM 적용을 가능하게 했습니다. |
 | <img src="https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/8c486872-ad32-450d-8344-91aa337662ce" width="200" height="100"> | 기존에 사용하던 pg-mem 라이브러리가 PostGIS 확장에서 제공하는 point 타입의 location field를 지원하지 않았습니다. 이에 따라, Docker를 사용한 컨테이너 가상 DB 테스트 방식을 채택했습니다. 이 방식은 보다 실제 환경에 가까운 테스트를 가능하게 하여 더 나은 품질의 소프트웨어 개발을 할 수 있었습니다. |
 | <img src="https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/544b33a8-d319-4a05-b484-7a71f1d73acf" width="200" height="100"> | 로그를 파일로 저장함으로써 추후 확인 작업을 용이하게 하기 위해, NestJS의 기본 logger 대신 Winston을 사용하여 custom logger를 구현했습니다. 또한, 모든 동작에 대해 일관된 로깅을 위해 interceptor를 활용했습니다. 이는 효율적인 로그 관리와 문제 해결에 도움을 주었습니다. |
