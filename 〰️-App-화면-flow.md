@@ -1,3 +1,3 @@
 
 
-![Group 2608572](https://github.com/boostcampwm2023/and06-nibobnebob/assets/82799840/e554ae8c-3be5-4a55-b65e-f3081553b81b)
+![Group 2608573](https://github.com/boostcampwm2023/and06-nibobnebob/assets/82799840/54f2f562-65a5-429c-adc1-3125d834ad3b)
