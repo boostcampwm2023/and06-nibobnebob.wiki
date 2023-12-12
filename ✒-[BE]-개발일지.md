@@ -12,7 +12,9 @@
 
 
 개발일지
-## 📢2023-11-07
+<details>
+<summary>📢2023-11-07</summary>
+<div markdown="1">
 
 > **고민사항**
 
@@ -26,12 +28,15 @@
 
 > **한 일 / 할 일**
 1. api 설계 생각하기 ( 엔드포인트, 응답 생각하기 )
-
-
+</div>
+</details>
 <br>
 
 
-## 📢2023-11-09
+<details>
+<summary>📢2023-11-09</summary>
+<div markdown="1">
+
 > **고민사항**
 
  **DB 관련 작업을 featureList에 추가해야하는가? 추가한다면 비기능적인 부분인가? 추가하여 DB를 FeatureList의 title로 정한다면, 각각의 다른 기능들에서는 DB entity, schema같은 부분들의 설계를 고려해야 하는가?**
@@ -115,10 +120,13 @@
 
 - https://developers.kakao.com/docs/latest/ko/local/dev-guide#search-by-category
 
-
+</div>
+</details>
 <br>
 
-## 📢2023-11-11
+<details>
+<summary>📢2023-11-11</summary>
+<div markdown="1">
 
 고민사항
 
@@ -157,9 +165,14 @@
     - DB 스키마 설계, ERD 그리기 (  https://dbdiagram.io/home , PostgreSQL )
     - 개발 프로세스 룰 정하기 ( 시간이 남으면 )
 
+</div>
+</details>
 <br>
 
-## 📢2023-11-12
+<details>
+<summary>📢2023-11-12</summary>
+<div markdown="1">
+
 
 **고민사항**
 
@@ -187,9 +200,13 @@
 - 결론 : 문서화는 모든 엔드포인트에서 하도록 하자.
 - 이유 : 미들웨어에서 라우팅 하지 않고 에러를 응답한다고 해도 각 엔드포인트에서는 에러 응답이 어떤 형식인지 문서화를 하는 것이 개발할때에는 좋다고 판단.
 
+</div>
+</details>
 <br>
 
-## 📢2023-11-13
+<details>
+<summary>📢2023-11-13</summary>
+<div markdown="1">
 
 >**고민사항**
 
@@ -210,10 +227,13 @@
 2. Ncloud 계정 나누기
    - https://guide.ncloud-docs.com/docs/subaccount-overview 참고하여 안드로이드, 백엔드 계정 분류
 
-
+</div>
+</details>
 <br>
 
-## 📢2023-11-14
+<details>
+<summary>📢2023-11-14</summary>
+<div markdown="1">
 
 >**고민사항**
 
@@ -243,10 +263,13 @@
 
     - 참고 : https://docs.nestjs.com/faq/request-lifecycle
 
-
+</div>
+</details>
 <br>
 
-## 📢2023-11-15
+<details>
+<summary>📢2023-11-15</summary>
+<div markdown="1">
 
 >**고민사항**
 
@@ -275,10 +298,13 @@
 
 - 마이 페이지 : 최근혁
 
+</div>
+</details>
 <br>
 
-## 📢2023-11-16
-
+<details>
+<summary>📢2023-11-16</summary>
+<div markdown="1">
 >**고민사항**
 
 **기술 적용**
@@ -310,10 +336,13 @@
 - Base Response 만들기
 - Guard 적용.
 
-
+</div>
+</details>
 <br>
 
-## 📢2023-11-20
+<details>
+<summary>📢2023-11-20</summary>
+<div markdown="1">
 
 >**고민사항**
 
@@ -329,7 +358,14 @@
 
 ![image](https://github.com/boostcampwm2023/and06-nibobnebob/assets/114638557/d36c66f3-c2f2-46ad-b954-681fedf0cfeb)
 
-## 📢2023-11-21
+</div>
+</details>
+<br>
+
+<details>
+<summary>📢2023-11-21</summary>
+<div markdown="1">
+
 
 >**고민사항**
 
@@ -348,7 +384,14 @@
 - 기존 네이버, 카카오로 이용할 계획이었던 음식점 정보 얻어올 api를 대체할 또다른 open api 찾기.
 - 서울시 음식점 공공 open api를 통한 12만개 음식점 지리 및 메타 데이터를 WAS가 받아와 DB에 저장.
 
-## 📢2023-11-22
+</div>
+</details>
+<br>
+
+<details>
+<summary>📢2023-11-22</summary>
+<div markdown="1">
+
 >**고민사항**
 
 **트러블 슈팅**
@@ -370,3 +413,7 @@
 >**한 일 / 할 일** 
 - 서울시 음식점 공공 open api를 통한 12만개 음식점 지리 및 메타 데이터를 WAS가 받아와 DB에 저장속도 개선 방안 생각하기
 - 팀 오프라인 미팅
+
+</div>
+</details>
+<br>
