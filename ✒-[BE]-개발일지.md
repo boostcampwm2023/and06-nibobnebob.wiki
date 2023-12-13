@@ -1,3 +1,18 @@
+## 기술 스택
+
+
+| 분류 | 사용 기술|
+|-- | --|
+|서버 프레임워크 | NestJS|
+|프로그래밍 언어 | TypeScript|
+|테스트 | Jest, Docker, Apache Jmeter|
+|로깅 | Winston|
+|DB | PostgreSQL, TypeORM|
+|웹 서버 | NginX|
+|클라우드 컴퓨팅 | Naver Cloud Platform|
+|이미지 저장 | Object Storage, multer, sharp|
+|CI/CD | GitHub Action, Docker|
+
 ## 기술적 도전
 
 | 사용 기술 | 기술 선택의 이유 |
