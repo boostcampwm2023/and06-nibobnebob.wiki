@@ -9,7 +9,7 @@
 |DataStore|[왜 DataStore 인가?](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%93%A6-%EC%99%9C-DataStore-%EC%9D%B8%EA%B0%80%3F)|
 |지도와 마커|---|
 |계층분리|---|
-|Glide|Glide 를 선택한 이유|
+|Glide|[Glide 를 선택한 이유](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/Glide)|
 |MVVM 아키텍쳐|[MVVM vs. MVP vs. MVC](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F--MVC---MVP---MVVM)|
 |네트워크 통신|Retrofit 과 Okhttp|
 |비동기|Coroutine|
