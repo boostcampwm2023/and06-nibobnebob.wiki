@@ -2,15 +2,15 @@
 
 |분류|정리|
 |------|---|
-|Navigation|Navigation 적용과 고민|
+|Navigation|[Navigation 적용과 고민](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%9A%80-Navigation-Component-%EC%A0%81%EC%9A%A9%EA%B3%BC-%EA%B3%A0%EB%AF%BC)|
 |화면 이동|[어플 전반 화면 이동의 흐름](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%E3%80%B0%EF%B8%8F-App-%ED%99%94%EB%A9%B4-flow)|
 |위치 권한|[위치 권한 허용 여부에 따른 기능의 동작](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%93%8D-%EC%9C%84%EC%B9%98-%EA%B6%8C%ED%95%9C-%ED%97%88%EC%9A%A9%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%A9%94%EC%9D%B8-%ED%99%94%EB%A9%B4-flow)|
 |지도 마커 보여주기|[필터를 변경할 때 지도 화면을 어떻게 이동시킬까?](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK011%5D-%EB%85%B8%EA%B7%A0%EC%9A%B1#%EB%84%A4%EC%9D%B4%EB%B2%84%EC%A7%80%EB%8F%84-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%BD%ED%97%98-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)|
-|DataStore|왜 DataStore 인가?|
+|DataStore|[왜 DataStore 인가?](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%93%A6-%EC%99%9C-DataStore-%EC%9D%B8%EA%B0%80%3F)|
 |지도와 마커|---|
 |계층분리|---|
 |Glide|Glide 를 선택한 이유|
-|MVVM 아키텍쳐|MVVM vs. MVP vs. MVC|
+|MVVM 아키텍쳐|[MVVM vs. MVP vs. MVC](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F--MVC---MVP---MVVM)|
 |네트워크 통신|Retrofit 과 Okhttp|
 |비동기|Coroutine|
 
