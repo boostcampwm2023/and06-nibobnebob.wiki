@@ -12,7 +12,7 @@
 |Glide|[Glide 를 선택한 이유](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/Glide)|
 |MVVM 아키텍쳐|[MVVM vs. MVP vs. MVC](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F--MVC---MVP---MVVM)|
 |네트워크 통신|[Retrofit 과 Okhttp](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/Retrofit,-Okhttp)|
-|비동기|Coroutine|
+|비동기|[Coroutine](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/Coroutine)|
 
 <br><br>
 
