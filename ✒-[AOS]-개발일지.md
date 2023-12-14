@@ -8,7 +8,7 @@
 |지도 마커 보여주기|[필터를 변경할 때 지도 화면을 어떻게 이동시킬까?](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%5BK011%5D-%EB%85%B8%EA%B7%A0%EC%9A%B1#%EB%84%A4%EC%9D%B4%EB%B2%84%EC%A7%80%EB%8F%84-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B2%BD%ED%97%98-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)|
 |DataStore|[왜 DataStore 인가?](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%93%A6-%EC%99%9C-DataStore-%EC%9D%B8%EA%B0%80%3F)|
 |지도와 마커|---|
-|계층분리|---|
+|계층분리|[Clean Architecture 도입 이유](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%EA%B3%84%EC%B8%B5%EB%B6%84%EB%A6%AC)|
 |Glide|[Glide 를 선택한 이유](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/Glide)|
 |MVVM 아키텍쳐|[MVVM vs. MVP vs. MVC](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/%F0%9F%8F%97%EF%B8%8F--MVC---MVP---MVVM)|
 |네트워크 통신|[Retrofit 과 Okhttp](https://github.com/boostcampwm2023/and06-nibobnebob/wiki/Retrofit,-Okhttp)|
